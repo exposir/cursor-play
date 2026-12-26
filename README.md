@@ -1,5 +1,7 @@
 # cursor-play
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 这是一个用来测试玩耍的项目，欢迎大家来一起玩耍！
 
 ## 项目介绍
